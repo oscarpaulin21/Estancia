@@ -1,0 +1,85 @@
+/* ====== Nueva solicitud de asesoría ====== */
+:root{
+  --bg:#f7f7fb; --card:#fff; --ink:#111827; --muted:#6b7280; --line:#e5e7eb;
+  --ok:#2563eb; --ok-h:#1e40af;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; padding:24px;
+  background:linear-gradient(135deg,#eef2ff 0%,#f7f7fb 40%,#ffffff 100%);
+  color:var(--ink);
+  font:14px/1.45 system-ui, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Título */
+h1{
+  margin:0 0 16px;
+  font-size:28px; line-height:1.2;
+}
+
+/* Tarjeta contenedora */
+.ns-card{
+  width:100%; max-width:860px; margin:0 auto;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:16px;
+  box-shadow:0 10px 30px rgba(2,6,23,.05);
+}
+
+/* Grid 2 columnas para pares de campos */
+.ns-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+@media (max-width:720px){
+  .ns-row{ grid-template-columns:1fr; }
+}
+
+/* Etiquetas y controles */
+label{font-weight:600; color:var(--ink)}
+.ns-field{margin:10px 0}
+
+select, input[type="date"], input[type="time"], input[type="text"], textarea{
+  width:100%;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:10px 12px;
+  outline:none;
+  transition:border-color .15s, box-shadow .15s;
+}
+
+select, input[type="date"], input[type="time"], input[type="text"]{ height:40px; }
+textarea{ min-height:96px; resize:vertical; }
+
+select:focus, input:focus, textarea:focus{
+  border-color:var(--ok);
+  box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* Área de comentarios */
+.ns-help{ color:var(--muted); font-size:12px; margin-top:4px }
+
+/* Acciones */
+.ns-actions{
+  display:flex; gap:10px; align-items:center; margin-top:14px;
+}
+.btn{
+  display:inline-block; padding:10px 14px; border-radius:10px; font-weight:700;
+  text-decoration:none; border:1px solid transparent; cursor:pointer;
+}
+.btn-primary{ background:var(--ok); color:#fff; border-color:var(--ok) }
+.btn-primary:hover{ background:var(--ok-h); border-color:var(--ok-h) }
+.btn-ghost{ background:#fff; color:#111; border:1px solid var(--line) }
+.btn-ghost:hover{ background:#f3f4f6 }
+
+/* Tabla/inputs viejos (fallback) si no agregas clases) */
+form table, form [cellpadding] { width:100% }
+form select, form input[type="date"], form input[type="time"], form textarea{
+  border-radius:10px; border:1px solid var(--line);
+}

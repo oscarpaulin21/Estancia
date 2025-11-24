@@ -1,0 +1,149 @@
+/* === Mi Perfil (Alumno) — estilo compacto y limpio === */
+:root{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --ink:#111827;
+  --muted:#6b7280;
+  --line:#e5e7eb;
+  --ok:#2563eb;
+  --ok-h:#1e40af;
+  --success:#059669;
+  --danger:#dc2626;
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+
+body{
+  margin:0;
+  padding:22px 16px 48px;
+  background:linear-gradient(135deg,#eef2ff 0%,#f7f7fb 40%,#ffffff 100%);
+  color:var(--ink);
+  font:14px/1.45 system-ui,Segoe UI,Roboto,Arial;
+}
+
+/* Título y meta (línea “Nombre: …”) */
+h1{
+  margin:4px auto 14px;
+  max-width:560px;            /* ancho acompasado al form */
+  font-size:26px;
+  letter-spacing:.2px;
+}
+p{ margin:0 0 12px; }
+p strong{
+  display:inline-block;
+  min-width:92px;
+  color:var(--muted);
+  font-weight:600;
+}
+
+/* Tarjeta/formulario */
+form{
+  width:100%;
+  max-width:560px;            /* compacto */
+  margin:12px auto 56px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px;               /* compacto */
+  box-shadow:0 6px 16px rgba(17,24,39,.07);
+}
+
+label{
+  display:block;
+  font-weight:600;
+  margin:10px 2px 6px;
+}
+
+input,select{
+  width:100%;
+  padding:10px 11px;          /* compacto */
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#fff;
+  transition:border-color .15s, box-shadow .15s, background .15s;
+  outline:none;
+}
+
+input:focus,select:focus{
+  border-color:var(--ok);
+  box-shadow:0 0 0 3px rgba(37,99,235,.12);
+}
+
+/* Fieldset de contraseña */
+fieldset{
+  margin-top:14px;
+  padding:12px;               /* compacto */
+  border:1px dashed var(--line);
+  border-radius:12px;
+  background:#fafbff;
+}
+legend{
+  padding:0 8px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* Acciones */
+.actions{ display:flex; gap:8px; margin-top:12px; }
+
+button{
+  cursor:pointer;
+  border:0;
+  border-radius:10px;
+  padding:10px 14px;          /* compacto */
+  font-weight:700;
+  color:#fff;
+  background:var(--ok);
+  transition:background .15s, transform .04s;
+}
+button:hover{ background:var(--ok-h); }
+button:active{ transform:translateY(1px); }
+
+a{
+  color:var(--ok);
+  text-decoration:none;
+  font-weight:600;
+}
+a:hover{ text-decoration:underline; }
+a.btn-ghost{
+  display:inline-block;
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink);
+  padding:10px 14px;
+  border-radius:10px;
+  text-decoration:none;
+}
+a.btn-ghost:hover{ background:#f3f4f6; }
+
+/* Flashes opcionales (si decides quitar inline styles) */
+.flash-ok{
+  max-width:560px;margin:12px auto;
+  background:#ecfdf5;border:1px solid #bbf7d0;color:#065f46;
+  padding:10px;border-radius:10px;
+}
+.flash-err{
+  max-width:560px;margin:12px auto;
+  background:#fef2f2;border:1px solid #fecaca;color:#7f1d1d;
+  padding:10px;border-radius:10px;
+}
+
+/* Responsive */
+@media (max-width:480px){
+  body{ padding:18px 12px 40px; }
+  form{ max-width:94%; padding:12px; }
+  h1{ max-width:94%; font-size:22px; }
+  p strong{ min-width:86px; }
+}
+/* Aplica al primer <p> que sigue al h1 */
+h1 + p{
+  max-width:560px;
+  margin:6px auto 12px;
+}
+h1 + p strong{
+  display:inline-block;
+  min-width:92px;
+  color:var(--muted);
+  font-weight:600;
+}

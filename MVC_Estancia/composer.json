@@ -1,0 +1,7 @@
+{
+    "name": "4pf41la_2004/mvc_estancia",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.2",
+        "mpdf/mpdf": "8.2"
+    }
+}

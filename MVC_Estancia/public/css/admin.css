@@ -1,0 +1,66 @@
+/* ====== Admin dashboard (ligero, sin frameworks) ====== */
+:root{
+  --bg:#f7f7fb; --card:#fff; --ink:#111827; --mut:#6b7280; --line:#e5e7eb;
+  --ok:#2563eb; --ok-h:#1e40af; --green:#16a34a; --green-2:#dcfce7;
+  --red:#dc2626; --red-2:#fee2e2;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:14px/1.45 system-ui,Segoe UI,Roboto,Arial;
+}
+.wrap{max-width:1100px;margin:22px auto;padding:0 16px}
+h1{margin:0 0 16px}
+.sub{color:var(--mut);margin:0 0 18px}
+
+/* Top actions */
+.actions{
+  display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 16px;
+}
+.btn{
+  appearance:none; border:1px solid var(--line); background:#fff; color:var(--ink);
+  padding:9px 12px; border-radius:10px; text-decoration:none; font-weight:700; cursor:pointer;
+}
+.btn-primary{background:var(--ok); color:#fff; border-color:var(--ok)}
+.btn-primary:hover{background:var(--ok-h)}
+.btn-danger{background:var(--red); color:#fff; border-color:var(--red)}
+.btn-outline{background:#fff}
+.btn:hover{filter:saturate(1.05)}
+
+/* KPI cards */
+.kpis{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:12px 0 20px;
+}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px;
+  box-shadow:0 8px 24px rgba(0,0,0,.05);
+}
+.k{font-size:28px; font-weight:800}
+.klabel{color:var(--mut)}
+
+/* Table */
+.table{
+  width:100%; border-collapse:separate; border-spacing:0; overflow:hidden;
+  border:1px solid var(--line); border-radius:12px; background:#fff;
+}
+.table th, .table td{padding:10px 12px; border-bottom:1px solid var(--line); text-align:left}
+.table thead th{background:#f3f4f6; font-size:12px; text-transform:uppercase; color:#374151}
+.table tbody tr:last-child td{border-bottom:0}
+
+/* Badges */
+.badge{display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px}
+.badge-ok{background:var(--green-2); border:1px solid #86efac; color:#065f46}
+.badge-off{background:var(--red-2); border:1px solid #fecaca; color:#7f1d1d}
+
+.meta{color:var(--mut); font-size:12px; margin:0 0 8px}
+
+/* Small screens */
+@media (max-width:820px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  .kpis{grid-template-columns:1fr}
+}

@@ -1,0 +1,96 @@
+/* Estilo general para el cuerpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7fb;
+  color: #111827;
+  margin: 20px;
+}
+
+/* Encabezado */
+h1 {
+  font-size: 2rem;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+/* Formulario de filtro de estatus */
+form {
+  max-width: 500px;
+  margin: 0 auto 20px;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+form label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+/* Tabla de solicitudes */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #e5e7eb;
+}
+
+table th {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+table a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+table a:hover {
+  text-decoration: underline;
+}
+
+/* Estilo para el enlace de volver */
+p a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+/* Mensaje de sin registros */
+table tr td[colspan="7"] {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+}
+.flash{margin:12px 0;padding:10px;border-radius:10px}
+.flash.ok{background:#ecfdf5;border:1px solid #10b981;color:#065f46}
+.flash.err{background:#fef2f2;border:1px solid #ef4444;color:#991b1b}
+
+.btn-link.danger{color:#b91c1c;text-decoration:none;font-weight:600}
+.btn-link.danger:hover{color:#991b1b;text-decoration:underline}
+

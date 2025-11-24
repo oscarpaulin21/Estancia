@@ -1,0 +1,66 @@
+:root{
+  --bg:#f7f7fb; --card:#fff; --ink:#0f172a; --muted:#6b7280; --line:#e5e7eb;
+  --brand:#2563eb; --brand-h:#1e40af; --danger:#dc2626;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; padding:22px;
+  background:linear-gradient(135deg,#eef2ff 0%,#f7f7fb 40%,#ffffff 100%);
+  color:var(--ink);
+  font:14px/1.45 system-ui,Segoe UI,Roboto,Arial;
+}
+
+.wrap{max-width:960px;margin:0 auto}
+.page-title{margin:0 0 14px;font-size:28px;font-weight:800}
+
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px;
+  padding:16px; margin:12px 0; box-shadow:0 10px 20px rgba(0,0,0,.04)
+}
+.card h2{margin:0 0 10px;font-size:18px}
+.sub{display:block;color:var(--muted);margin:-2px 0 6px}
+
+.row{display:grid;gap:10px}
+.row-2{grid-template-columns:1fr auto}
+.row-3{grid-template-columns:220px 1fr auto}
+@media (max-width:720px){ .row-2,.row-3{grid-template-columns:1fr} }
+
+label{font-weight:600;color:var(--muted)}
+select,input[type="text"]{
+  width:100%; padding:10px; border:1px solid var(--line); border-radius:10px; background:#fff;
+}
+select:focus,input[type="text"]:focus{
+  outline:none; border-color:#c7d2fe; box-shadow:0 0 0 4px rgba(37,99,235,.12)
+}
+
+.btn{
+  display:inline-block; padding:10px 14px; border-radius:12px; font-weight:700;
+  text-decoration:none; border:1px solid transparent; cursor:pointer
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-h)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:#f3f4f6}
+.btn-danger{background:#fee2e2;color:#7f1d1d;border:1px solid #fecaca}
+.btn-danger:hover{background:#fecaca}
+
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+.tbl{width:100%;border-collapse:collapse;background:#fff}
+.tbl thead th{
+  background:#eef2ff;color:#111;border-bottom:1px solid var(--line);
+  text-align:left;padding:10px;font-weight:800
+}
+.tbl td{padding:10px;border-bottom:1px solid var(--line)}
+.tbl tr:hover td{background:#fafafa}
+.tbl .empty{color:var(--muted);text-align:center}
+
+.page-back{margin-top:10px}
+.page-back a{color:var(--brand);text-decoration:none;font-weight:700}
+.page-back a:hover{text-decoration:underline}
+
+/* flashes (ya usas .ok/.err, los unifico) */
+.flash{margin:8px 0 0;padding:10px;border-radius:10px}
+.flash-ok,.ok{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0}
+.flash-err,.err{background:#fef2f2;color:#7f1d1d;border:1px solid #fecaca}

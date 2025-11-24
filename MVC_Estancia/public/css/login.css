@@ -1,0 +1,22 @@
+:root { --bg:#f7f7fb; --card:#fff; --ink:#111827; --muted:#6b7280; --line:#e5e7eb;
+            --ok:#2563eb; --ok-h:#1e4fc2; --danger:#dc2626; --danger-h:#b91c1c; }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:linear-gradient(135deg,#eef2ff 0%,#f7f7fb 40%,#ffffff 100%);color:var(--ink);
+         font:14px/1.45 system-ui,Segoe UI,Roboto,Arial;display:grid;place-items:center}
+    .card{width:100%;max-width:380px;background:var(--card);border:1px solid var(--line);
+          border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.06);padding:22px}
+    .brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .logo{width:36px;height:36px;border-radius:10px;background:#e0e7ff;border:1px solid #c7d2fe;
+          display:grid;place-items:center;font-weight:800;color:#4338ca}
+    h1{font-size:18px;margin:0}
+    p.sub{margin:4px 0 16px;color:var(--muted)}
+    label{display:block;font-weight:600;margin:10px 0 6px;font-size:13px}
+    input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;outline:0}
+    .btn{width:100%;margin-top:14px;appearance:none;border:0;border-radius:10px;padding:11px 14px;
+         font-weight:700;cursor:pointer;background:var(--ok);color:#fff}
+    .btn:hover{background:var(--ok-h)}
+    .error{background:#fee2e2;border:1px solid #fecaca;color:#7f1d1d;
+           padding:10px 12px;border-radius:10px;margin:0 0 12px}
+    .foot{margin-top:12px;color:var(--muted);text-align:center;font-size:12px}
+    .link{display:block;text-align:center;margin-top:10px;color:#2563eb;text-decoration:none;font-weight:600}

@@ -1,0 +1,157 @@
+/* Estilos generales */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f7f7fb;
+  color: #333;
+  margin: 20px;
+}
+
+h1, h2 {
+  color: #333;
+  font-weight: 700;
+}
+
+/* Sección de acciones */
+section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #2563eb;
+}
+
+section ul {
+  list-style: none;
+  padding: 0;
+}
+
+section ul li {
+  margin-bottom: 8px;
+}
+
+section ul li a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+section ul li a:hover {
+  text-decoration: underline;
+}
+
+/* KPIs */
+section ul {
+  padding: 0;
+  font-size: 1rem;
+}
+
+section ul li {
+  padding: 5px 0;
+}
+
+/* Tabla de asesorías */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #e5e7eb;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #f3f4f6;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #f9fafb;
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+tbody td a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+tbody td a:hover {
+  text-decoration: underline;
+}
+
+/* Estilo para formulario */
+form {
+  max-width: 680px;
+  margin: 12px auto;
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 12px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+/* Estilo para el botón */
+button[type="submit"], .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover, .btn:hover {
+  background-color: #1e40af;
+}
+
+/* Mensajes de error */
+.error {
+  background-color: #fee2e2;
+  color: #7f1d1d;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+/* Sección oculta */
+.hidden {
+  display: none;
+}
+
+/* Enlace de "volver al listado" */
+.link {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Estilo para los selectores */
+select {
+  cursor: pointer;
+}
